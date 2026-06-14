@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ArduinoReceiver</string>
+    <string name="app_title">Driver Safety Monitor</string>
+    <string name="status_disconnected">Status: Disconnected</string>
+    <string name="status_connecting">Status: Connecting...</string>
+    <string name="button_connect">Connect to HC-05</string>
+    <string name="button_disconnect">Disconnect</string>
+    <string name="log_title">COMMUNICATION LOG:</string>
+    <string name="log_placeholder">Ready to connect. Click above to start monitoring.</string>
+
+    <!-- Yeh do strings timer aur button ke liye zaroori hain. -->
+    <string name="button_awake">I\'M AWAKE</string>
+    <!-- button_awake_timer mein %1$s placeholder hai, jismein seconds ki value aayegi. -->
+    <string name="button_awake_timer">I\'M AWAKE (%1$s)</string>
+
+</resources>
